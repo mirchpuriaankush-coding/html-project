@@ -6,16 +6,22 @@
 </head>
 
 <center>
-    <h2 style="background-color:; color: rgb(10,210,70)">
- <div>   <u>Student Registration Form</u></h2> </div>
+    
+ <div id="ankush">  
+ Student Registration Form
+ 
+ </div>
+ 
+ 
 <br><br>
 
-<form action="indext.html">
-    <table align="center">
+<form id="login-page">
+
+    <table align="center"> 
        <tr>
-      
  <td><label for="name"><b>Enter First Name:</b></label></td>
  <td><input type="text" id="name" placeholder="First na..." required></td>
+<td>  <input class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)">  </td>
         </tr>
 
         <!-- पासवर्ड और शो पासवर्ड चेकबॉक्स -->
@@ -23,9 +29,12 @@
     <td><label for="password"><b>Enter Password:</b></label></td>
 <td>
     <input type="password" id="myPassword" placeholder="passwo..." required>
+   <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"> </td>
+</td>  
 <tr>
     <td><label for="father-name"><b>Enter Father Name:</b></label></td>
     <td><input type="text" id="father-name" placeholder="Father..." required></td>
+    <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
     <td><label><b>Enter Gender:</b></label></td>
@@ -37,18 +46,23 @@
         <label for="male2">
         <input type="radio" id="male2" name="gender" required> Other
   </td>  
+  
+  <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"> </td>
 </tr>
 <tr>
      <td> <label for="village"> <b> Enter Village: </b> </label> </td>
      <td> <input type="text" id="village" placeholder="Enter villa..." required> </td>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
     <td> <label for="friend"> <b> Enter Best Friend: </b> </label> </td>
     <td> <input type="text" id="friend" placeholder="Best frie..." required> </td>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
 <td><label for="email"><b> Enter Email: </b></label></td>
 <td><input type="text" id="email" placeholder="Email..." required></td>
+<td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr> 
 
@@ -73,7 +87,9 @@
         <option value="B.AD">B.AD</option>
         <option value="M.A">M.A</option>
         <option value="M.AD">M.AD</option>
-</tr>
+   </select>
+   </td>
+   <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 <tr>
 <td><label for="stateSelect"><b>Enter State:</b></label> </td>
 <td> 
@@ -109,6 +125,7 @@
     <option value="West Bengal">पश्चिम बंगाल (West Bengal)</option>
 </select>
 </td>
+<td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
     <td><label for="country"><b>Enter Country:</b></label></td>
@@ -318,48 +335,98 @@
             
         </select>
     </td>
+    <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 
 <tr>
     <td> <label for="city"> <b> Enter City: </b> </label> </td>
     <td> <input type="city" id="City" placeholder="Enter ci..."required>
+    <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
     <td> <label for="Family"> <b> Enter Family Members </b> </label> </td>
     <td> <input type="number" id="Family" placeholder="Family Mem..." required> </td>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"> </td>
 </tr>
 <tr>
     <td> <label for="Current Age"> <b> Enter Current Age:</b> </label> </td>
-    <td> <input type="number" id="Current Age" placeholder="Current..."> </td>
+    <td> <input type="number" id="Current Age" placeholder="Current..." required> </td>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr> 
     <td> <label for="school"> <b> Enter School Name: </b> </label> </td>
     <td> <input type="text" id="school" placeholder="School Na..." required> </td>
+    <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"> </td>
 </td>
 <tr>
     <td><label for="number"><b>Enter Phone Number:</b></label></td>      
-    <td><input type="tel" pattern="[0-9]{10}" placeholder="Phone..."></td>
+    <td><input type="tel" pattern="[0-9]{10}" placeholder="Phone..." required></td>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"> </td>
 </tr>
 <tr> 
     <td> <label for="Caste"> <b> Enter Caste: </b> </label> </td>
     <td> <input type="text" id="Caste" placeholder="Enter cas..." required>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
     <td><label for="roll"><b>Enter Roll Number & SRN:</b></label></td>
-    <td><input type="tel" id="roll" placeholder="Roll nu..."></td>
+    <td><input type="tel" id="roll" placeholder="Roll nu..." required></td>
+    <td><input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 <tr>
     <td><label for="date"><b>Enter Date Of Birth:</b></label></td>
     <td><input type="date" id="date" required></td>
+    <td> <input  class="clear-data" type="button" value="Clear Data" onclick="clearRow(this)"></td>
 </tr>
 </table>
 <br>
- <button type="submit">Submit</button>
+
+<div class="btn-reset">
+<button class="reset" type="reset">Reset</button>
+<button class="submit" type="submit"> Register </button> 
+</div>
+  </form>
     
     <style type="text/css">
     
+   .btn-reset{
+   display:flex;
+   gap: 25px;
+   justify-content: space-around;
+   }
     
-   div{
+    a{
+    text-decoration:none;
+    /**display:flex;**/
+    
+    
+    }
+    
+    #ankush{
+    background-color: #A431FF;
+    display:inline;
+    font-weight: bold;
+    font-size: 25px;
+    color:white;
+    border-radius:4px;
+    }
+    
+  .clear-data{
+  opacity: 0.7;
+  box-shadow: 0px 7px 10px rgba(28,141,255,0.2);
+ position:relative;
+ bottom: 4px;
+ border: 3px solid red;
+ background-color: red;
+ }
+    
+.clear-data:active {
+transform:scaleX(.89);
+}
+
+   }
+    
+   div{ 
    background-color: rgba(200,24,25,0.6);
    display:inline;
    border-radius:20px;
@@ -381,17 +448,42 @@
     font-size: 18px;
     }
     
-    button {
-    width: 550px;
+   .reset {
+    width: 270px;
     height: 40px;
-    border: 3px dotted gold;
+    border: 3px solid red;
     border-radius: 10px;
     color: red;
-    background-color: orange;
+    background-color: red;
     font-size: 18px;
     cursor: pointer;
     margin-top: 50px;
+    opacity: 0.6;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    color: black;
     }
+    
+    .submit {
+    width: 270px;
+    height: 40px;
+    border: 3px solid #17ff17;
+    border-radius: 10px;
+    color: red;
+    background-color: #17ff17;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 50px;
+    opacity: 0.6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: black;
+    }
+    
+    
+    
     
  /* यह कोड रेडियो बटन्स की फालतू चौड़ाई को हटाकर उन्हें पास-पास ले आएगा */
  input[type="radio"] {
@@ -418,17 +510,35 @@
  color: black;            /* यहाँ टेक्स्ट का रंग लिखें */
  }
  
- body{
- background-image: url(pri.jpg);
- background-size:cover;
- 
- 
- }
+body{
+background-color:gray;
+
+}
     
-    </style>
+ </style>
     
-</form>
-</center>
+    <script>
+    function clearRow(btn) {
+    let row = btn.closest("tr");
+    if (!row) return;
+    
+    // Text, Password, Number आदि के लिए
+    row.querySelectorAll("input[type='text'], input[type='password'], input[type='email'], input[type='number']").forEach(inp => {
+    inp.value = "";
+    });
+    
+    // Radio और Checkbox के लिए
+    row.querySelectorAll("input[type='radio'], input[type='checkbox']").forEach(box => {
+    box.checked = false;
+    });
+    
+    // Dropdown (<select>) के लिए
+    row.querySelectorAll("select").forEach(sel => {
+    sel.selectedIndex = 0;
+    });
+    }
+    </script>
+    
 
 </body>
 </html>
