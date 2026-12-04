@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zomato Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ऊपर का Zomato रेड बैनर */
+    .top-banner {
+      width: 100%;
+      height: 230px;
+      background: linear-gradient(135deg, #e23744, #cb202d);
+      border-bottom-left-radius: 32px;
+      border-bottom-right-radius: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .brand-logo {
+      font-size: 44px;
+      font-weight: 800;
+      font-style: italic;
+      letter-spacing: -1px;
+    }
+
+    .brand-tagline {
+      font-size: 14px;
+      margin-top: 6px;
+      opacity: 0.92;
+    }
+
+    /* बीच का सफेद लॉगिन कार्ड */
+    .login-card {
+      width: 90%;
+      max-width: 400px;
+      background-color: #ffffff;
+      margin-top: -45px;
+      padding: 26px 22px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .login-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1c1c1c;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .input-group {
+      margin-bottom: 14px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #4b5563;
+      margin-bottom: 6px;
+    }
+
+    .input-group input {
+      width: 100%;
+      height: 46px;
+      padding: 0 14px;
+      border: 1.5px solid #d1d5db;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    /* बॉक्स पर क्लिक करने पर लाल बॉर्डर */
+    .input-group input:focus {
+      border-color: #e23744;
+      box-shadow: 0 0 0 3px rgba(226, 55, 68, 0.12);
+    }
+
+    .login-btn {
+      width: 100%;
+      height: 48px;
+      margin-top: 8px;
+      background-color: #e23744;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .login-btn:active {
+      transform: scale(0.98);
+      background-color: #c82333;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 18px 0;
+      color: #9ca3af;
+      font-size: 13px;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .divider span {
+      padding: 0 10px;
+    }
+
+    .google-btn {
+      width: 100%;
+      height: 46px;
+      background-color: #ffffff;
+      color: #374151;
+      border: 1.5px solid #d1d5db;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 11px;
+      color: #6b7280;
+      margin-top: 18px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-banner">
+    <div class="brand-logo">zomato.job</div>
+    <div class="brand-tagline">India's #1 Food Delivery and Dining App</div>
+  </div>
+
+  <div class="login-card">
+    <div class="login-title">Log in or sign up</div>
+
+    <form onsubmit="handleLogin(event)">
+      <div class="input-group">
+        <label>Your Name</label>
+        <input type="text" id="username" placeholder="Enter your name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="login-btn">Continue</button>
+    </form>
+
+    <div class="divider"><span>OR</span></div>
+
+    <button type="button" class="google-btn" onclick="alert('Google Login Clicked!')">
+      Continue with Google
+    </button>
+
+    <p class="footer-note">
+      By continuing, you agree to our Terms of Service & Privacy Policy.
+    </p>
+  </div>
+
+  <script>
+  /*  function handleLogin(event) {
+      event.preventDefault();
+      const name = document.getElementById("username").value;
+      alert("Welcome to Zomato, " + name + "!");
+    } */
+  </script>
+
+</body>
+</html>
